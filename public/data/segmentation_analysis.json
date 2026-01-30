@@ -1,0 +1,190 @@
+{
+  "Global": {
+    "By Product Type": {
+      "Anti-degradants": {
+        "Antioxidants": {},
+        "Antiozonants": {},
+        "p-phenylenediamine": {},
+        "Others": {
+          "Others": {
+            "Others": {
+              "Others": {
+                "Others": {
+                  "Others": {
+                    "Others": {
+                      "Others": {
+                        "Others": {
+                          "Others": {
+                            "Others": {
+                              "Others": {
+                                "Others": {
+                                  "Others": {
+                                    "Others": {
+                                      "Others": {
+                                        "Others": {
+                                          "Others": {
+                                            "Others": {
+                                              "Others": {}
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Accelerators": {
+        "Thiazoles": {},
+        "Sulfenamides": {},
+        "Thiurams": {},
+        "Dithiocarbamates": {},
+        "Others": {
+          "Others": {
+            "Others": {
+              "Others": {
+                "Others": {
+                  "Others": {
+                    "Others": {
+                      "Others": {
+                        "Others": {
+                          "Others": {
+                            "Others": {
+                              "Others": {
+                                "Others": {
+                                  "Others": {
+                                    "Others": {
+                                      "Others": {
+                                        "Others": {
+                                          "Others": {
+                                            "Others": {
+                                              "Others": {}
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Processing Aids & Plasticizers/Promoters": {
+        "Dispersing Agents": {},
+        "Mold Release Agents": {},
+        "Peptizers": {},
+        "Others": {
+          "Others": {
+            "Others": {
+              "Others": {
+                "Others": {
+                  "Others": {
+                    "Others": {
+                      "Others": {
+                        "Others": {
+                          "Others": {
+                            "Others": {
+                              "Others": {
+                                "Others": {
+                                  "Others": {
+                                    "Others": {
+                                      "Others": {
+                                        "Others": {
+                                          "Others": {
+                                            "Others": {
+                                              "Others": {}
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Flame Retardants": {
+        "Halogenated": {},
+        "Phosphorus-based": {},
+        "Mineral Fillers": {},
+        "Halogen-free": {}
+      }
+    },
+    "By Rubber Type": {},
+    "By Application": {},
+    "By Distribution Channel": {},
+    "By Region": {
+      "North America": {
+        "U.S.": {},
+        "Canada": {}
+      },
+      "Europe": {
+        "U.K.": {},
+        "Germany": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      },
+      "Asia Pacific": {
+        "China": {},
+        "India": {},
+        "Japan": {},
+        "South Korea": {},
+        "ASEAN": {},
+        "Australia": {},
+        "Rest of Asia Pacific": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Argentina": {},
+        "Mexico": {},
+        "Rest of Latin America": {}
+      },
+      "Middle East": {
+        "GCC": {},
+        "Israel": {},
+        "Rest of Middle East": {}
+      },
+      "Africa": {
+        "Egypt": {},
+        "Nigeria": {},
+        "Kenya": {},
+        "South Africa": {},
+        "Rest of Africa": {}
+      }
+    }
+  }
+}
